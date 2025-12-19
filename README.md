@@ -16,12 +16,15 @@ SETUP INSTRUCTIONS
 
 1. Clone the repository
    --------------------
-   git clone <your-github-repo-url>
-   cd <project-folder>
+   git clone https://github.com/DK-69/Cost_Optimizer_Project.git
+   cd Cost_Optimizer_Project
+
 
 2. Create virtual environment (optional)
    ------------------------------------------------------
    python -m venv venv
+
+   
    Activate:
    - Windows:
      venv\Scripts\activate
