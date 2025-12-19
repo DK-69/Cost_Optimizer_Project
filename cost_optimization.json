@@ -1,0 +1,161 @@
+{
+  "project_name": "Market Analysis Tool",
+  "analysis": {
+    "total_monthly_cost": 23820,
+    "budget": 3000,
+    "budget_variance": -18020,
+    "service_costs": {
+      "EC2": 11850,
+      "RDS": 900,
+      "S3": 720,
+      "Lambda": 225,
+      "Nginx": 680,
+      "MongoDB": 527.5
+    },
+    "high_cost_services": {
+      "EC2": 11850,
+      "RDS": 900,
+      "S3": 720
+    },
+    "is_over_budget": true
+  },
+  "recommendations": [
+    {
+      "title": "Migrate EC2 to GCP",
+      "service": "EC2",
+      "current_cost": 11850,
+      "potential_saving": 3000,
+      "recommendation_type": "migration",
+      "description": "Migrate EC2 instances to GCP to take advantage of lower pricing and better scalability.",
+      "implementation_effort": 8,
+      "risk_level": 6,
+      "steps": [
+        "Assess EC2 instances and determine which ones can be migrated to GCP.",
+        "Create GCP instances with the same configuration as the EC2 instances.",
+        "Migrate data from EC2 to GCP instances.",
+        "Update applications to use GCP instances instead of EC2 instances."
+      ],
+      "cloud_providers": [
+        "AWS",
+        "GCP"
+      ],
+      "alternative": {
+        "provider": "GCP",
+        "service": "GCE",
+        "cost": 9000
+      }
+    },
+    {
+      "title": "Use Azure Kubernetes Service (AKS)",
+      "service": "EC2",
+      "current_cost": 11850,
+      "potential_saving": 2500,
+      "recommendation_type": "optimization",
+      "description": "Use AKS to manage and orchestrate containerized applications, which can lead to cost savings and better scalability.",
+      "implementation_effort": 6,
+      "risk_level": 5,
+      "steps": [
+        "Assess EC2 instances and determine which ones can be replaced with AKS.",
+        "Create AKS clusters with the same configuration as the EC2 instances.",
+        "Migrate applications to use AKS instead of EC2 instances."
+      ],
+      "cloud_providers": [
+        "AWS",
+        "Azure"
+      ],
+      "alternative": {
+        "provider": "Azure",
+        "service": "AKS",
+        "cost": 9500
+      }
+    },
+    {
+      "title": "Use Free Open-Source Alternatives",
+      "service": "Nginx",
+      "current_cost": 680,
+      "potential_saving": 680,
+      "recommendation_type": "optimization",
+      "description": "Use free open-source alternatives to Nginx, such as NGINX Open Source or HAProxy.",
+      "implementation_effort": 4,
+      "risk_level": 3,
+      "steps": [
+        "Assess Nginx usage and determine which features can be replaced with open-source alternatives.",
+        "Install and configure open-source alternatives."
+      ],
+      "cloud_providers": [],
+      "alternative": {
+        "provider": "Open-Source",
+        "service": "NGINX Open Source",
+        "cost": 0
+      }
+    },
+    {
+      "title": "Use Serverless Functions",
+      "service": "Lambda",
+      "current_cost": 225,
+      "potential_saving": 200,
+      "recommendation_type": "optimization",
+      "description": "Use serverless functions to reduce costs and improve scalability.",
+      "implementation_effort": 5,
+      "risk_level": 4,
+      "steps": [
+        "Assess Lambda usage and determine which functions can be replaced with serverless functions.",
+        "Create and deploy serverless functions."
+      ],
+      "cloud_providers": [
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "alternative": {
+        "provider": "AWS",
+        "service": "Lambda",
+        "cost": 25
+      }
+    },
+    {
+      "title": "Rightsizing RDS Instances",
+      "service": "RDS",
+      "current_cost": 900,
+      "potential_saving": 300,
+      "recommendation_type": "optimization",
+      "description": "Rightsizing RDS instances can help reduce costs and improve performance.",
+      "implementation_effort": 3,
+      "risk_level": 2,
+      "steps": [
+        "Assess RDS instances and determine which ones can be rightsized.",
+        "Rightsize RDS instances."
+      ],
+      "cloud_providers": [],
+      "alternative": {
+        "provider": "RDS",
+        "service": "RDS",
+        "cost": 600
+      }
+    },
+    {
+      "title": "Use Cloud Cost Estimation Tools",
+      "service": "EC2",
+      "current_cost": 11850,
+      "potential_saving": 1500,
+      "recommendation_type": "optimization",
+      "description": "Use cloud cost estimation tools to optimize costs and improve scalability.",
+      "implementation_effort": 7,
+      "risk_level": 5,
+      "steps": [
+        "Assess EC2 usage and determine which instances can be optimized.",
+        "Use cloud cost estimation tools to optimize EC2 instances."
+      ],
+      "cloud_providers": [
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "alternative": {
+        "provider": "AWS",
+        "service": "Cloud Cost Estimation Tool",
+        "cost": 0
+      }
+    }
+  ]
+}

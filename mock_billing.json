@@ -1,0 +1,167 @@
+[
+  {
+    "month": "2024-01",
+    "service": "EC2",
+    "resource_id": "i-12345678",
+    "region": "ap-south-1",
+    "usage_type": "instance-hours",
+    "usage_quantity": 100,
+    "unit": "hours",
+    "cost_inr": 800,
+    "desc": "Compute instance usage"
+  },
+  {
+    "month": "2024-01",
+    "service": "RDS",
+    "resource_id": "db-12345678",
+    "region": "ap-south-1",
+    "usage_type": "storage-gb",
+    "usage_quantity": 20,
+    "unit": "GB",
+    "cost_inr": 300,
+    "desc": "Database storage usage"
+  },
+  {
+    "month": "2024-01",
+    "service": "S3",
+    "resource_id": "s3-bucket-123",
+    "region": "ap-south-1",
+    "usage_type": "storage-gb",
+    "usage_quantity": 50,
+    "unit": "GB",
+    "cost_inr": 150,
+    "desc": "Object storage usage"
+  },
+  {
+    "month": "2024-01",
+    "service": "Lambda",
+    "resource_id": "lambda-function-123",
+    "region": "ap-south-1",
+    "usage_type": "invocations",
+    "usage_quantity": 1000,
+    "unit": "invocations",
+    "cost_inr": 50,
+    "desc": "Serverless function invocations"
+  },
+  {
+    "month": "2024-01",
+    "service": "Nginx",
+    "resource_id": "nginx-12345678",
+    "region": "ap-south-1",
+    "usage_type": "instance-hours",
+    "usage_quantity": 50,
+    "unit": "hours",
+    "cost_inr": 200,
+    "desc": "Proxy server instance usage"
+  },
+  {
+    "month": "2024-01",
+    "service": "MongoDB",
+    "resource_id": "mongodb-12345678",
+    "region": "ap-south-1",
+    "usage_type": "storage-gb",
+    "usage_quantity": 15,
+    "unit": "GB",
+    "cost_inr": 225,
+    "desc": "Database storage usage"
+  },
+  {
+    "month": "2024-02",
+    "service": "EC2",
+    "resource_id": "i-23456789",
+    "region": "ap-south-1",
+    "usage_type": "instance-hours",
+    "usage_quantity": 120,
+    "unit": "hours",
+    "cost_inr": 960,
+    "desc": "Compute instance usage"
+  },
+  {
+    "month": "2024-02",
+    "service": "RDS",
+    "resource_id": "db-23456789",
+    "region": "ap-south-1",
+    "usage_type": "storage-gb",
+    "usage_quantity": 25,
+    "unit": "GB",
+    "cost_inr": 375,
+    "desc": "Database storage usage"
+  },
+  {
+    "month": "2024-02",
+    "service": "S3",
+    "resource_id": "s3-bucket-234",
+    "region": "ap-south-1",
+    "usage_type": "storage-gb",
+    "usage_quantity": 60,
+    "unit": "GB",
+    "cost_inr": 180,
+    "desc": "Object storage usage"
+  },
+  {
+    "month": "2024-02",
+    "service": "Lambda",
+    "resource_id": "lambda-function-234",
+    "region": "ap-south-1",
+    "usage_type": "invocations",
+    "usage_quantity": 1500,
+    "unit": "invocations",
+    "cost_inr": 75,
+    "desc": "Serverless function invocations"
+  },
+  {
+    "month": "2024-03",
+    "service": "Nginx",
+    "resource_id": "nginx-23456789",
+    "region": "ap-south-1",
+    "usage_type": "instance-hours",
+    "usage_quantity": 60,
+    "unit": "hours",
+    "cost_inr": 240,
+    "desc": "Proxy server instance usage"
+  },
+  {
+    "month": "2024-03",
+    "service": "MongoDB",
+    "resource_id": "mongodb-23456789",
+    "region": "ap-south-1",
+    "usage_type": "storage-gb",
+    "usage_quantity": 18,
+    "unit": "GB",
+    "cost_inr": 202.5,
+    "desc": "Database storage usage"
+  },
+  {
+    "month": "2024-04",
+    "service": "EC2",
+    "resource_id": "i-34567890",
+    "region": "ap-south-1",
+    "usage_type": "instance-hours",
+    "usage_quantity": 140,
+    "unit": "hours",
+    "cost_inr": 1120,
+    "desc": "Compute instance usage"
+  },
+  {
+    "month": "2024-05",
+    "service": "RDS",
+    "resource_id": "db-34567890",
+    "region": "ap-south-1",
+    "usage_type": "storage-gb",
+    "usage_quantity": 30,
+    "unit": "GB",
+    "cost_inr": 450,
+    "desc": "Database storage usage"
+  },
+  {
+    "month": "2024-06",
+    "service": "S3",
+    "resource_id": "s3-bucket-345",
+    "region": "ap-south-1",
+    "usage_type": "storage-gb",
+    "usage_quantity": 80,
+    "unit": "GB",
+    "cost_inr": 240,
+    "desc": "Object storage usage"
+  }
+]

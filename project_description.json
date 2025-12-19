@@ -1,0 +1,13 @@
+{
+  "name": "Market Analysis Tool",
+  "budget_inr_per_month": 3000,
+  "description": "Market analysis tool for e-commerce to track highest selling products each month",
+  "tech_stack": {
+    "React": "Frontend",
+    "Node.js": "Backend",
+    "MongoDB": "Database",
+    "Nginx": "Proxy Server",
+    "AWS": "Hosting"
+  },
+  "non_functional_requirements": ""
+}
